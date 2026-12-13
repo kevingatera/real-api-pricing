@@ -157,8 +157,16 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
     records = {r["slug"]: r for r in payload["records"]}
     prior_name, prior = prior_snapshot()
     recon = Reconstructor(payload["records"])
-    reassigned = reassigned_slugs(prior, records)
-    mapping = [e for e in configuration_map(prior) if e["slug"] not in reassigned]
+    full_map = configuration_map(prior)
+    reassigned = {k: v for k, v in reassigned_slugs(prior, records).items() if k in {e["slug"] for e in full_map}}
+    mapping = [e for e in full_map if e["slug"] not in reassigned]
+    # Plan models left with no mapping wait in remapNeeded (carried every week) until a person adds
+    # one in MAP_ADDITIONS, so the notice repeats instead of firing once.
+    still_mapped = {e["model"] for e in mapping}
+    remap_needed = [r for r in prior.get("remapNeeded", []) if r["model"] not in still_mapped]
+    remap_needed += [{"model": e["model"], "slug": e["slug"], "was": reassigned[e["slug"]][0],
+                      "now": reassigned[e["slug"]][1]}
+                     for e in full_map if e["slug"] in reassigned and e["model"] not in still_mapped]
     check_payload(prior, records, mapping, version)
 
     by_model: dict[str, list[dict]] = {}
@@ -304,11 +312,15 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
         "configurationsSetAside": set_aside,
         "estimatedRecords": {BOARD: estimated},
         "estimatedRows": sorted({r["model"] for r in scores if r["secondary"].get("proxy")}),
-        "notEstimated": not_estimated,
+        "notEstimated": not_estimated + [
+            {"model": r["model"], "reason": f"its AA slug {r['slug']} now names {r['now']} (was {r['was']}); "
+                                            "check and remap it in MAP_ADDITIONS"}
+            for r in remap_needed if r["model"] not in {x["model"] for x in scores}],
+        "remapNeeded": remap_needed,
         "carriedForward": {CODING_BOARD: prior.get("carriedForward", {}).get(CODING_BOARD, prior_name)},
     }
     summary = summarize(prior_name, prior, out, records, mapping, version)
-    summary["reassigned"] = [{"slug": k, "was": a, "now": b} for k, (a, b) in sorted(reassigned.items())]
+    summary["remapNeeded"] = remap_needed
     return name, out, summary
 
 
