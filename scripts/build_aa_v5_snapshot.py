@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -67,6 +68,25 @@ def configuration_map(prior: dict) -> list[dict]:
             seen.add((e["model"], e["slug"]))
             out.append(e)
     return sorted(out, key=lambda e: (e["model"], e["slug"]))
+
+
+def reassigned_slugs(prior: dict, records: dict) -> dict[str, tuple[str, str]]:
+    """Slugs AA now uses for a different model: {slug: (prior name, current name)}.
+
+    AA moved "step-5" from Step 5 Preview to the released Step 5 and gave the preview its own slug
+    (2026-12). A mapping through such a slug would score the plan model with another model's data,
+    so the build drops it and the weekly report asks a person to remap it.
+    """
+    def base(name):  # "GLM-5.3-Flash (Max)" is the same model as "GLM-5.3-Flash"; an effort label is not a new model
+        return re.sub(r"\s*\([^)]*\)", "", name or "").strip().casefold()
+
+    before = {r["slug"]: r for r in prior["rawRecords"][BOARD]}
+    out = {}
+    for slug, record in records.items():
+        was, now = before.get(slug, {}).get("name"), record.get("name")
+        if was and now and base(was) != base(now):
+            out[slug] = (was, now)
+    return out
 
 
 def check_payload(prior: dict, records: dict, mapping: list, version: str) -> None:
@@ -137,7 +157,16 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
     records = {r["slug"]: r for r in payload["records"]}
     prior_name, prior = prior_snapshot()
     recon = Reconstructor(payload["records"])
-    mapping = configuration_map(prior)
+    full_map = configuration_map(prior)
+    reassigned = {k: v for k, v in reassigned_slugs(prior, records).items() if k in {e["slug"] for e in full_map}}
+    mapping = [e for e in full_map if e["slug"] not in reassigned]
+    # Plan models left with no mapping wait in remapNeeded (carried every week) until a person adds
+    # one in MAP_ADDITIONS, so the notice repeats instead of firing once.
+    still_mapped = {e["model"] for e in mapping}
+    remap_needed = [r for r in prior.get("remapNeeded", []) if r["model"] not in still_mapped]
+    remap_needed += [{"model": e["model"], "slug": e["slug"], "was": reassigned[e["slug"]][0],
+                      "now": reassigned[e["slug"]][1]}
+                     for e in full_map if e["slug"] in reassigned and e["model"] not in still_mapped]
     check_payload(prior, records, mapping, version)
 
     by_model: dict[str, list[dict]] = {}
@@ -283,10 +312,16 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
         "configurationsSetAside": set_aside,
         "estimatedRecords": {BOARD: estimated},
         "estimatedRows": sorted({r["model"] for r in scores if r["secondary"].get("proxy")}),
-        "notEstimated": not_estimated,
+        "notEstimated": not_estimated + [
+            {"model": r["model"], "reason": f"its AA slug {r['slug']} now names {r['now']} (was {r['was']}); "
+                                            "check and remap it in MAP_ADDITIONS"}
+            for r in remap_needed if r["model"] not in {x["model"] for x in scores}],
+        "remapNeeded": remap_needed,
         "carriedForward": {CODING_BOARD: prior.get("carriedForward", {}).get(CODING_BOARD, prior_name)},
     }
-    return name, out, summarize(prior_name, prior, out, records, mapping, version)
+    summary = summarize(prior_name, prior, out, records, mapping, version)
+    summary["remapNeeded"] = remap_needed
+    return name, out, summary
 
 
 def semantic(r: dict) -> str:
