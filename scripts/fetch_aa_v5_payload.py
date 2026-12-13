@@ -56,7 +56,8 @@ PAGE_FIELDS = {
     # values checked equal to the leaderboard's slug-keyed scores in the prior v5 snapshot.
     "omniscienceAccuracy": "omniscience-accuracy", "harveyLab": "harvey-lab-aa",
     "healthbench": "healthbench", "healthbenchProfessional": "healthbench-professional",
-    "vialsScore": "vials-aa", "aa3dElo": "aa-3d", "code2videoElo": "code2video-aa", "itBenchSre": "itbench-aa",
+    "vials": "vials-aa", "vialsScore": "vials-aa",  # renamed vialsScore -> vials by 2026-12-12
+    "aa3dElo": "aa-3d", "code2videoElo": "code2video-aa", "itBenchSre": "itbench-aa",
 }
 IDENTITY = ("slug", "name", "shortName", "intelligenceIndex", "intelligenceIndexIsEstimated", "isReasoning",
             "isOpenWeights", "deprecated", "modelCreatorName", "price1mInputTokens", "price1mOutputTokens",

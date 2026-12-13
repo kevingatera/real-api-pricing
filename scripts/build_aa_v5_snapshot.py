@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -67,6 +68,25 @@ def configuration_map(prior: dict) -> list[dict]:
             seen.add((e["model"], e["slug"]))
             out.append(e)
     return sorted(out, key=lambda e: (e["model"], e["slug"]))
+
+
+def reassigned_slugs(prior: dict, records: dict) -> dict[str, tuple[str, str]]:
+    """Slugs AA now uses for a different model: {slug: (prior name, current name)}.
+
+    AA moved "step-5" from Step 5 Preview to the released Step 5 and gave the preview its own slug
+    (2026-12). A mapping through such a slug would score the plan model with another model's data,
+    so the build drops it and the weekly report asks a person to remap it.
+    """
+    def base(name):  # "GLM-5.3-Flash (Max)" is the same model as "GLM-5.3-Flash"; an effort label is not a new model
+        return re.sub(r"\s*\([^)]*\)", "", name or "").strip().casefold()
+
+    before = {r["slug"]: r for r in prior["rawRecords"][BOARD]}
+    out = {}
+    for slug, record in records.items():
+        was, now = before.get(slug, {}).get("name"), record.get("name")
+        if was and now and base(was) != base(now):
+            out[slug] = (was, now)
+    return out
 
 
 def check_payload(prior: dict, records: dict, mapping: list, version: str) -> None:
@@ -137,7 +157,8 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
     records = {r["slug"]: r for r in payload["records"]}
     prior_name, prior = prior_snapshot()
     recon = Reconstructor(payload["records"])
-    mapping = configuration_map(prior)
+    reassigned = reassigned_slugs(prior, records)
+    mapping = [e for e in configuration_map(prior) if e["slug"] not in reassigned]
     check_payload(prior, records, mapping, version)
 
     by_model: dict[str, list[dict]] = {}
@@ -286,7 +307,9 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
         "notEstimated": not_estimated,
         "carriedForward": {CODING_BOARD: prior.get("carriedForward", {}).get(CODING_BOARD, prior_name)},
     }
-    return name, out, summarize(prior_name, prior, out, records, mapping, version)
+    summary = summarize(prior_name, prior, out, records, mapping, version)
+    summary["reassigned"] = [{"slug": k, "was": a, "now": b} for k, (a, b) in sorted(reassigned.items())]
+    return name, out, summary
 
 
 def semantic(r: dict) -> str:
