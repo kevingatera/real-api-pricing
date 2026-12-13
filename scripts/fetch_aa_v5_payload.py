@@ -106,8 +106,8 @@ def leaderboard_record(m: dict) -> dict:
     return record
 
 
-def page_record(body: str, slug: str) -> dict | None:
-    """Pick the richest object on the page whose own slug is slug, and reduce it."""
+def _best_page_object(body: str, slug: str) -> dict | None:
+    """Pick the richest object on the page whose own slug is slug."""
     best = None
     for match in re.finditer(r'"slug":"%s"' % re.escape(slug), body):
         depth, i = 0, match.start()
@@ -126,8 +126,10 @@ def page_record(body: str, slug: str) -> dict | None:
         if isinstance(obj, dict) and obj.get("slug") == slug and "intelligenceIndex" in obj:
             if best is None or len(obj) > len(best):
                 best = obj
-    if best is None:
-        return None
+    return best
+
+
+def _reduce_page_object(best: dict) -> dict:
     benchmarks = {s: best[f] for f, s in PAGE_FIELDS.items() if number(best.get(f)) is not None}
     # The leaderboard publishes the complement of the page's hallucination rate.
     if number(best.get("omniscienceHallucinationRate")) is not None:
@@ -140,6 +142,71 @@ def page_record(body: str, slug: str) -> dict | None:
     record.update({"modelCreatorName": best.get("modelCreatorName") or creator.get("name"),
                    "benchmarks": benchmarks, "readFrom": "model-page"})
     return record
+
+
+def page_record_and_raw(body: str, slug: str) -> tuple[dict, dict] | None:
+    """Reduce a model page, keeping the raw page object for rename detection."""
+    best = _best_page_object(body, slug)
+    return (_reduce_page_object(best), best) if best is not None else None
+
+
+def page_record(body: str, slug: str) -> dict | None:
+    """Pick the richest object on the page whose own slug is slug, and reduce it."""
+    pair = page_record_and_raw(body, slug)
+    return pair[0] if pair is not None else None
+
+
+def prior_benchmarks() -> dict[str, dict]:
+    """Benchmark values by model slug from the prior v5 snapshot."""
+    _, prior = prior_snapshot()
+    return {r["slug"]: dict(r.get("benchmarks") or {}) for r in prior["rawRecords"]["aa_intelligence_index"]}
+
+
+def adopt_renamed_fields(observations, prior: dict[str, dict]) -> list[dict]:
+    """Adopt a renamed page field only on a single, consistent value match.
+
+    observations is a list of (reduced record, raw page object) pairs. For each benchmark slug
+    the prior snapshot had for that model but the reduced record lacks, scan the raw object's
+    top-level numeric fields that PAGE_FIELDS does not already map. A slug is adopted only when
+    every record with a match points to the same single field and no record matches more than
+    one field. Adopted values are written into the reduced records; PAGE_FIELDS is not changed.
+    Returns [{"slug": ..., "field": ..., "records": N}].
+    """
+    observations = list(observations)
+    fields_by_slug: dict[str, set[str]] = {}
+    blocked: set[str] = set()
+    counts: dict[tuple[str, str], int] = {}
+    for record, raw in observations:
+        if not isinstance(raw, dict):
+            continue
+        for bench_slug, prior_value in (prior.get(record.get("slug")) or {}).items():
+            if bench_slug in (record.get("benchmarks") or {}) or number(prior_value) is None:
+                continue
+            matches = [f for f, v in raw.items()
+                       if f not in PAGE_FIELDS and number(v) is not None and abs(v - prior_value) < 1e-9]
+            if len(matches) > 1:
+                blocked.add(bench_slug)
+            elif len(matches) == 1:
+                fields_by_slug.setdefault(bench_slug, set()).add(matches[0])
+                counts[(bench_slug, matches[0])] = counts.get((bench_slug, matches[0]), 0) + 1
+    adopted = {}
+    renames = []
+    for bench_slug in sorted(fields_by_slug):
+        if bench_slug in blocked or len(fields_by_slug[bench_slug]) != 1:
+            continue
+        field = next(iter(fields_by_slug[bench_slug]))
+        adopted[bench_slug] = field
+        renames.append({"slug": bench_slug, "field": field, "records": counts[(bench_slug, field)]})
+    for record, raw in observations:
+        if not isinstance(raw, dict):
+            continue
+        for bench_slug, field in adopted.items():
+            prior_value = (prior.get(record.get("slug")) or {}).get(bench_slug)
+            if prior_value is None or bench_slug in (record.get("benchmarks") or {}):
+                continue
+            if number(raw.get(field)) is not None and abs(raw[field] - prior_value) < 1e-9:
+                record.setdefault("benchmarks", {})[bench_slug] = raw[field]
+    return renames
 
 
 def mapped_slugs() -> set[str]:
@@ -167,7 +234,7 @@ def main() -> int:
     models, _ = DECODER.raw_decode(body[body.index("[", key):])
     records = {m["slug"]: leaderboard_record(m) for m in models if m.get("slug")}
     wanted = sorted(mapped_slugs() | {e["anchor"] for e in SAME_WEIGHTS} | set(args.slugs))
-    missing, failed = [], []
+    missing, failed, page_observations = [], [], []
     for n, slug in enumerate(wanted, 1):
         page = None
         for attempt in range(3):
@@ -188,24 +255,42 @@ def main() -> int:
         if page is None:
             failed.append(slug)
             continue
-        record = page_record(page, slug) if page else None
+        pair = page_record_and_raw(page, slug) if page else None
+        record = pair[0] if pair is not None else None
         if record is None:
             missing.append(slug)
-        elif slug not in records or len(record["benchmarks"]) > len(records[slug]["benchmarks"]):
-            # Model pages carry the full evaluation set; prefer them when richer.
-            records[slug] = record
+        else:
+            page_observations.append((slug, record, pair[1]))
+            if slug not in records or len(record["benchmarks"]) > len(records[slug]["benchmarks"]):
+                # Model pages carry the full evaluation set; prefer them when richer.
+                records[slug] = record
         print(f"[{n}/{len(wanted)}] {slug}", file=sys.stderr)
         time.sleep(1.0)
 
     if failed:
         # A page that could not be read is not evidence that AA dropped the configuration.
         raise SystemExit(f"could not read {len(failed)} model page(s): {', '.join(failed)}")
+
+    field_renames = adopt_renamed_fields(
+        [(record, raw) for _slug, record, raw in page_observations], prior_benchmarks())
+    for rename in field_renames:
+        print(f"AA field rename adopted: {rename['field']} -> {rename['slug']} "
+              f"({rename['records']} record(s))", file=sys.stderr)
+    # Carry an adopted value into the kept record when the leaderboard record won on richness.
+    for slug, record, _raw in page_observations:
+        kept = records.get(slug)
+        if kept is not None and kept is not record:
+            for rename in field_renames:
+                bench = rename["slug"]
+                if bench in record.get("benchmarks", {}) and bench not in kept.get("benchmarks", {}):
+                    kept.setdefault("benchmarks", {})[bench] = record["benchmarks"][bench]
     out = {
         "readAt": time.strftime("%Y-%m-%d"),
         "indexVersion": version_of(html),
         "leaderboardConfigurations": len(models),
         "modelPagesRead": len(wanted),
         "modelPagesWithoutRecord": missing,
+        "fieldRenames": field_renames,
         "records": sorted(records.values(), key=lambda r: r["slug"]),
     }
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
