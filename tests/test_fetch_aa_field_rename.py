@@ -45,6 +45,13 @@ class AdoptRenamedFieldsTest(unittest.TestCase):
         self.assertEqual(a["benchmarks"], {})
         self.assertEqual(b["benchmarks"], {})
 
+    def test_single_coincidental_match_not_adopted(self):
+        a = record("model-a")
+        prior = {"model-a": {"vials-aa": 0.0}}
+        renames = fetch.adopt_renamed_fields([(a, {"slug": "model-a", "unrelatedCount": 0})], prior)
+        self.assertEqual(renames, [])
+        self.assertEqual(a["benchmarks"], {})
+
     def test_changed_value_not_adopted(self):
         a = record("model-a")
         prior = {"model-a": {"vials-aa": 42.0}}

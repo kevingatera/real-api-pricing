@@ -162,6 +162,9 @@ def prior_benchmarks() -> dict[str, dict]:
     return {r["slug"]: dict(r.get("benchmarks") or {}) for r in prior["rawRecords"]["aa_intelligence_index"]}
 
 
+MIN_RENAME_RECORDS = 2
+
+
 def adopt_renamed_fields(observations, prior: dict[str, dict]) -> list[dict]:
     """Adopt a renamed page field only on a single, consistent value match.
 
@@ -169,7 +172,7 @@ def adopt_renamed_fields(observations, prior: dict[str, dict]) -> list[dict]:
     the prior snapshot had for that model but the reduced record lacks, scan the raw object's
     top-level numeric fields that PAGE_FIELDS does not already map. A slug is adopted only when
     every record with a match points to the same single field and no record matches more than
-    one field. Adopted values are written into the reduced records; PAGE_FIELDS is not changed.
+    one field, and at least MIN_RENAME_RECORDS records agree. Adopted values are written into the reduced records; PAGE_FIELDS is not changed.
     Returns [{"slug": ..., "field": ..., "records": N}].
     """
     observations = list(observations)
@@ -195,6 +198,8 @@ def adopt_renamed_fields(observations, prior: dict[str, dict]) -> list[dict]:
         if bench_slug in blocked or len(fields_by_slug[bench_slug]) != 1:
             continue
         field = next(iter(fields_by_slug[bench_slug]))
+        if counts[(bench_slug, field)] < MIN_RENAME_RECORDS:
+            continue  # one match can be a coincidence (two fields both 0 or 50.0)
         adopted[bench_slug] = field
         renames.append({"slug": bench_slug, "field": field, "records": counts[(bench_slug, field)]})
     for record, raw in observations:
