@@ -1987,7 +1987,7 @@
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:562696a7a818bf1c",
+    "configuration_id": "aa_intelligence_index:fcccb86c5e02fafc",
     "board": "aa_intelligence_index",
     "model": "claude-fable-5",
     "variant": "Claude Fable 5 [proxy]",
@@ -1996,21 +1996,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 42.2287,
+    "score": 37.7023,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Claude Fable 5 [proxy]",
-      "score": 42.2287,
+      "score": 37.7023,
       "secondary": {
-        "scoreRoundedDisplay": 42,
+        "scoreRoundedDisplay": 38,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:claude-fable-5",
         "shortName": "Claude Fable 5 [proxy]",
@@ -2021,14 +2021,14 @@
         "effort": "with fallback",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/claude-fable-5",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "claude-fable-5"
           ],
@@ -2045,16 +2045,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:f989a2c2cf65c84e",
+    "configuration_id": "aa_intelligence_index:7c7cdb9ceaeaf0b0",
     "board": "aa_intelligence_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Opus 4.8 (max) [proxy]",
@@ -2063,21 +2063,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 31.5142,
+    "score": 29.9525,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Claude Opus 4.8 (max) [proxy]",
-      "score": 31.5142,
+      "score": 29.9525,
       "secondary": {
-        "scoreRoundedDisplay": 32,
+        "scoreRoundedDisplay": 30,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:claude-opus-4-8",
         "shortName": "Claude Opus 4.8 (max) [proxy]",
@@ -2088,14 +2088,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/claude-opus-4-8",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "claude-opus-4-8"
           ],
@@ -2112,16 +2112,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:dae3e835b9cd3e21",
+    "configuration_id": "aa_intelligence_index:222fd918a8a56f4e",
     "board": "aa_intelligence_index",
     "model": "claude-opus-5",
     "variant": "Claude Opus 5 (max)",
@@ -2136,8 +2136,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/claude-opus-5",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_intelligence_index",
@@ -2155,11 +2155,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/claude-opus-5",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:f3e253d8739b02e2",
+    "configuration_id": "aa_intelligence_index:04b7cb5cd1998013",
     "board": "aa_intelligence_index",
     "model": "claude-sonnet-5",
     "variant": "Claude Sonnet 5 (max) [proxy]",
@@ -2168,21 +2168,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 23.606,
+    "score": 24.8635,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-sonnet-5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Claude Sonnet 5 (max) [proxy]",
-      "score": 23.606,
+      "score": 24.8635,
       "secondary": {
-        "scoreRoundedDisplay": 24,
+        "scoreRoundedDisplay": 25,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:claude-sonnet-5",
         "shortName": "Claude Sonnet 5 (max) [proxy]",
@@ -2193,14 +2193,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/claude-sonnet-5",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 4.38,
-          "median_error": 1.48,
-          "validated_on": 109,
+          "band": 3.83,
+          "median_error": 1.8,
+          "validated_on": 26,
           "anchor_slugs": [
             "claude-sonnet-5"
           ],
@@ -2217,16 +2217,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:3e49545a5bd1b1de",
+    "configuration_id": "aa_intelligence_index:a3493b24547d4984",
     "board": "aa_intelligence_index",
     "model": "claude-sonnet-5",
     "variant": "Claude Sonnet 5 (low) [proxy]",
@@ -2235,21 +2235,21 @@
     "agent_harness": null,
     "reasoning_effort": "low",
     "service_mode": null,
-    "score": 12.1747,
+    "score": 13.6585,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-sonnet-5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Claude Sonnet 5 (low) [proxy]",
-      "score": 12.1747,
+      "score": 13.6585,
       "secondary": {
-        "scoreRoundedDisplay": 12,
+        "scoreRoundedDisplay": 14,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:claude-sonnet-5-low",
         "shortName": "Claude Sonnet 5 (low) [proxy]",
@@ -2260,14 +2260,14 @@
         "effort": "low",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/claude-sonnet-5-low",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.6,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "claude-sonnet-5-low"
           ],
@@ -2284,16 +2284,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:d485f8e0cef93226",
+    "configuration_id": "aa_intelligence_index:279093bf050bc2de",
     "board": "aa_intelligence_index",
     "model": "claude-sonnet-5",
     "variant": "Claude Sonnet 5 (medium) [proxy]",
@@ -2302,21 +2302,21 @@
     "agent_harness": null,
     "reasoning_effort": "medium",
     "service_mode": null,
-    "score": 15.0994,
+    "score": 17.2636,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-sonnet-5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Claude Sonnet 5 (medium) [proxy]",
-      "score": 15.0994,
+      "score": 17.2636,
       "secondary": {
-        "scoreRoundedDisplay": 15,
+        "scoreRoundedDisplay": 17,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:claude-sonnet-5-medium",
         "shortName": "Claude Sonnet 5 (medium) [proxy]",
@@ -2327,14 +2327,14 @@
         "effort": "medium",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/claude-sonnet-5-medium",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.6,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "claude-sonnet-5-medium"
           ],
@@ -2351,16 +2351,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:eae5e566d7aba547",
+    "configuration_id": "aa_intelligence_index:3dcd2f9de1596771",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-flash",
     "variant": "DeepSeek V4 Flash 0731 (max) [proxy]",
@@ -2369,21 +2369,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 22.3758,
+    "score": 23.3457,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "DeepSeek V4 Flash 0731 (max) [proxy]",
-      "score": 22.3758,
+      "score": 23.3457,
       "secondary": {
-        "scoreRoundedDisplay": 22,
+        "scoreRoundedDisplay": 23,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:deepseek-v4-flash",
         "shortName": "DeepSeek V4 Flash 0731 (max) [proxy]",
@@ -2394,14 +2394,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/deepseek-v4-flash",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.47,
-          "median_error": 2.4,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "deepseek-v4-flash"
           ],
@@ -2418,16 +2418,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:da9e8ee6e3e86c5f",
+    "configuration_id": "aa_intelligence_index:347c5607ac8564ce",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-flash",
     "variant": "DeepSeek V4 Flash (max) [proxy]",
@@ -2436,21 +2436,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 14.743,
+    "score": 15.5437,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "DeepSeek V4 Flash (max) [proxy]",
-      "score": 14.743,
+      "score": 15.5437,
       "secondary": {
-        "scoreRoundedDisplay": 15,
+        "scoreRoundedDisplay": 16,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:deepseek-v4-flash-0420",
         "shortName": "DeepSeek V4 Flash (max) [proxy]",
@@ -2461,14 +2461,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/deepseek-v4-flash-0420",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.47,
-          "median_error": 2.4,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "deepseek-v4-flash-0420"
           ],
@@ -2485,16 +2485,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:419903c175da8b09",
+    "configuration_id": "aa_intelligence_index:a6bd3799b5b5a7c2",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-flash",
     "variant": "DeepSeek V4 Flash (high) [proxy]",
@@ -2503,21 +2503,21 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 18.4168,
+    "score": 16.7875,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "DeepSeek V4 Flash (high) [proxy]",
-      "score": 18.4168,
+      "score": 16.7875,
       "secondary": {
-        "scoreRoundedDisplay": 18,
+        "scoreRoundedDisplay": 17,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:deepseek-v4-flash-0420-high",
         "shortName": "DeepSeek V4 Flash (high) [proxy]",
@@ -2528,14 +2528,14 @@
         "effort": "high",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/deepseek-v4-flash-0420-high",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.47,
-          "median_error": 2.4,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "deepseek-v4-flash-0420-high"
           ],
@@ -2552,16 +2552,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:76cb86f2bd4559a6",
+    "configuration_id": "aa_intelligence_index:c833009b620c3033",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-flash-vision-exp",
     "variant": "DeepSeek V4 Flash Vision (max) [proxy]",
@@ -2570,19 +2570,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 24.7341,
+    "score": 25.4341,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash-vision-exp",
       "boardId": "aa_intelligence_index",
       "variantLabel": "DeepSeek V4 Flash Vision (max) [proxy]",
-      "score": 24.7341,
+      "score": 25.4341,
       "secondary": {
         "scoreRoundedDisplay": 25,
         "intelligenceIndexIsEstimated": true,
@@ -2595,14 +2595,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/deepseek-v4-flash-vision",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.77,
-          "median_error": 1.19,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "deepseek-v4-flash-vision"
           ],
@@ -2619,16 +2619,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:44d11e5b012408d7",
+    "configuration_id": "aa_intelligence_index:c0a6613e7d2e040f",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-pro",
     "variant": "DeepSeek V4 Pro 0813 (max)",
@@ -2643,8 +2643,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/deepseek-v4-pro",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-pro",
       "boardId": "aa_intelligence_index",
@@ -2662,11 +2662,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/deepseek-v4-pro",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:ab362c8f6266285c",
+    "configuration_id": "aa_intelligence_index:dcd9bb8502a37f1c",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4.1-flash",
     "variant": "DeepSeek V4.1 Flash 1017 (max)",
@@ -2675,21 +2675,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 32.5896393532027,
+    "score": 32.4041772319906,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4.1-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "DeepSeek V4.1 Flash 1017 (max)",
-      "score": 32.5896393532027,
+      "score": 32.4041772319906,
       "secondary": {
-        "scoreRoundedDisplay": 33,
+        "scoreRoundedDisplay": 32,
         "intelligenceIndexIsEstimated": null,
         "slug": "deepseek-v4-1-flash-1017",
         "shortName": "DeepSeek V4.1 Flash 1017 (max)",
@@ -2700,11 +2700,11 @@
         "effort": "max effort"
       },
       "source": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:8a54f72a2b80c44c",
+    "configuration_id": "aa_intelligence_index:7acef80065dfe420",
     "board": "aa_intelligence_index",
     "model": "gemini-3.1-pro",
     "variant": "Gemini 3.1 Pro Preview [proxy]",
@@ -2713,21 +2713,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 20.6711,
+    "score": 18.2497,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.1-pro",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Gemini 3.1 Pro Preview [proxy]",
-      "score": 20.6711,
+      "score": 18.2497,
       "secondary": {
-        "scoreRoundedDisplay": 21,
+        "scoreRoundedDisplay": 18,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gemini-3-1-pro-preview",
         "shortName": "Gemini 3.1 Pro Preview [proxy]",
@@ -2738,14 +2738,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gemini-3-1-pro-preview",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.97,
-          "median_error": 0.97,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "gemini-3-1-pro-preview"
           ],
@@ -2762,16 +2762,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:c8613d2da76c0ef0",
+    "configuration_id": "aa_intelligence_index:644d75175ed34ca0",
     "board": "aa_intelligence_index",
     "model": "gemini-3.7-flash",
     "variant": "Gemini 3.7 Flash (high) [proxy]",
@@ -2780,19 +2780,19 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 27.4817,
+    "score": 27.4377,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.7-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Gemini 3.7 Flash (high) [proxy]",
-      "score": 27.4817,
+      "score": 27.4377,
       "secondary": {
         "scoreRoundedDisplay": 27,
         "intelligenceIndexIsEstimated": true,
@@ -2805,14 +2805,14 @@
         "effort": "high",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gemini-3-7-flash",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gemini-3-7-flash"
           ],
@@ -2829,16 +2829,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:4c6249d6cdd3b541",
+    "configuration_id": "aa_intelligence_index:9bd37eb3e6d3c177",
     "board": "aa_intelligence_index",
     "model": "gemini-3.8-flash",
     "variant": "Gemini 3.8 Flash (high)",
@@ -2847,19 +2847,19 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 30.8468119957291,
+    "score": 30.695296844214,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gemini-3-8-flash",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.8-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Gemini 3.8 Flash (high)",
-      "score": 30.8468119957291,
+      "score": 30.695296844214,
       "secondary": {
         "scoreRoundedDisplay": 31,
         "intelligenceIndexIsEstimated": null,
@@ -2867,16 +2867,16 @@
         "shortName": "Gemini 3.8 Flash (high)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Google",
         "effort": "high"
       },
       "source": "https://artificialanalysis.ai/models/gemini-3-8-flash",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:3e8009a3428d6ac3",
+    "configuration_id": "aa_intelligence_index:d3ae2cabe753c990",
     "board": "aa_intelligence_index",
     "model": "gemini-3.8-flash",
     "variant": "Gemini 3.8 Flash (low)",
@@ -2885,36 +2885,36 @@
     "agent_harness": null,
     "reasoning_effort": "low",
     "service_mode": null,
-    "score": 22.548302237854,
+    "score": 22.497797187349,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gemini-3-8-flash-low",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.8-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Gemini 3.8 Flash (low)",
-      "score": 22.548302237854,
+      "score": 22.497797187349,
       "secondary": {
-        "scoreRoundedDisplay": 23,
+        "scoreRoundedDisplay": 22,
         "intelligenceIndexIsEstimated": null,
         "slug": "gemini-3-8-flash-low",
         "shortName": "Gemini 3.8 Flash (low)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Google",
         "effort": "low"
       },
       "source": "https://artificialanalysis.ai/models/gemini-3-8-flash-low",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:c52c60769f5b0a14",
+    "configuration_id": "aa_intelligence_index:61d8643177e2ba1e",
     "board": "aa_intelligence_index",
     "model": "gemini-3.8-flash",
     "variant": "Gemini 3.8 Flash (medium)",
@@ -2929,8 +2929,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gemini-3-8-flash-medium",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.8-flash",
       "boardId": "aa_intelligence_index",
@@ -2943,16 +2943,16 @@
         "shortName": "Gemini 3.8 Flash (medium)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Google",
         "effort": "medium"
       },
       "source": "https://artificialanalysis.ai/models/gemini-3-8-flash-medium",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:d7087fc831c5923c",
+    "configuration_id": "aa_intelligence_index:285f4e25d740eb6f",
     "board": "aa_intelligence_index",
     "model": "glm-5.1",
     "variant": "GLM-5.1 [proxy]",
@@ -2961,21 +2961,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 15.6415,
+    "score": 14.7673,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.1",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GLM-5.1 [proxy]",
-      "score": 15.6415,
+      "score": 14.7673,
       "secondary": {
-        "scoreRoundedDisplay": 16,
+        "scoreRoundedDisplay": 15,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:glm-5-1",
         "shortName": "GLM-5.1 [proxy]",
@@ -2986,14 +2986,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/glm-5-1",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.47,
-          "median_error": 2.4,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "glm-5-1"
           ],
@@ -3010,16 +3010,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:7ff73963aa9fe421",
+    "configuration_id": "aa_intelligence_index:ec3bd7022a443561",
     "board": "aa_intelligence_index",
     "model": "glm-5.2",
     "variant": "GLM-5.2 (max) [proxy]",
@@ -3028,21 +3028,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 18.8346,
+    "score": 19.719,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.2",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GLM-5.2 (max) [proxy]",
-      "score": 18.8346,
+      "score": 19.719,
       "secondary": {
-        "scoreRoundedDisplay": 19,
+        "scoreRoundedDisplay": 20,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:glm-5-2",
         "shortName": "GLM-5.2 (max) [proxy]",
@@ -3053,14 +3053,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/glm-5-2",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.88,
-          "median_error": 1.08,
-          "validated_on": 109,
+          "band": 2.32,
+          "median_error": 1.11,
+          "validated_on": 26,
           "anchor_slugs": [
             "glm-5-2"
           ],
@@ -3077,16 +3077,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:9232efa652edbd54",
+    "configuration_id": "aa_intelligence_index:eef9f0038ef301b5",
     "board": "aa_intelligence_index",
     "model": "glm-5.3",
     "variant": "GLM-5.3 (max)",
@@ -3095,19 +3095,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 31.653381843882,
+    "score": 31.5523717428719,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/glm-5-3",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.3",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GLM-5.3 (max)",
-      "score": 31.653381843882,
+      "score": 31.5523717428719,
       "secondary": {
         "scoreRoundedDisplay": 32,
         "intelligenceIndexIsEstimated": null,
@@ -3115,42 +3115,42 @@
         "shortName": "GLM-5.3 (max)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Z AI",
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/glm-5-3",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:828d8d54c306fdb1",
+    "configuration_id": "aa_intelligence_index:57fa63433bfc21c9",
     "board": "aa_intelligence_index",
     "model": "glm-5.3-flash",
-    "variant": "GLM-5.3-Flash",
+    "variant": "GLM-5.3-Flash (max)",
     "score_is_estimated": null,
     "score_is_proxy": false,
     "agent_harness": null,
-    "reasoning_effort": null,
+    "reasoning_effort": "max",
     "service_mode": null,
-    "score": 27.803889160883,
+    "score": 27.742995221489,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/glm-5-3-flash",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.3-flash",
       "boardId": "aa_intelligence_index",
-      "variantLabel": "GLM-5.3-Flash",
-      "score": 27.803889160883,
+      "variantLabel": "GLM-5.3-Flash (max)",
+      "score": 27.742995221489,
       "secondary": {
         "scoreRoundedDisplay": 28,
         "intelligenceIndexIsEstimated": null,
         "slug": "glm-5-3-flash",
-        "shortName": "GLM-5.3-Flash",
+        "shortName": "GLM-5.3-Flash (max)",
         "releaseDate": null,
         "isReasoning": true,
         "deprecated": false,
@@ -3158,11 +3158,11 @@
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/glm-5-3-flash",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:24e2999c9280ab9d",
+    "configuration_id": "aa_intelligence_index:94e09474984383a7",
     "board": "aa_intelligence_index",
     "model": "gpt-5.5",
     "variant": "GPT-5.5 (xhigh) [proxy]",
@@ -3171,21 +3171,21 @@
     "agent_harness": null,
     "reasoning_effort": "xhigh",
     "service_mode": null,
-    "score": 27.4507,
+    "score": 25.5118,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.5 (xhigh) [proxy]",
-      "score": 27.4507,
+      "score": 25.5118,
       "secondary": {
-        "scoreRoundedDisplay": 27,
+        "scoreRoundedDisplay": 26,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-5",
         "shortName": "GPT-5.5 (xhigh) [proxy]",
@@ -3196,14 +3196,14 @@
         "effort": "xhigh",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-5",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-5"
           ],
@@ -3220,16 +3220,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:90efc2e93ebf5962",
+    "configuration_id": "aa_intelligence_index:f69ac071dafff1e2",
     "board": "aa_intelligence_index",
     "model": "gpt-5.5",
     "variant": "GPT-5.5 (high) [proxy]",
@@ -3238,21 +3238,21 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 24.954,
+    "score": 24.1081,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.5 (high) [proxy]",
-      "score": 24.954,
+      "score": 24.1081,
       "secondary": {
-        "scoreRoundedDisplay": 25,
+        "scoreRoundedDisplay": 24,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-5-high",
         "shortName": "GPT-5.5 (high) [proxy]",
@@ -3263,14 +3263,14 @@
         "effort": "high",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-5-high",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-5-high"
           ],
@@ -3287,16 +3287,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:17caa26101a8cbb2",
+    "configuration_id": "aa_intelligence_index:de7f26b645d3642e",
     "board": "aa_intelligence_index",
     "model": "gpt-5.5",
     "variant": "GPT-5.5 (medium) [proxy]",
@@ -3305,21 +3305,21 @@
     "agent_harness": null,
     "reasoning_effort": "medium",
     "service_mode": null,
-    "score": 21.6685,
+    "score": 21.2972,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.5 (medium) [proxy]",
-      "score": 21.6685,
+      "score": 21.2972,
       "secondary": {
-        "scoreRoundedDisplay": 22,
+        "scoreRoundedDisplay": 21,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-5-medium",
         "shortName": "GPT-5.5 (medium) [proxy]",
@@ -3330,14 +3330,14 @@
         "effort": "medium",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-5-medium",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-5-medium"
           ],
@@ -3354,16 +3354,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:4b3679468a3a2b31",
+    "configuration_id": "aa_intelligence_index:80f6ea6978cbd995",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-luna",
     "variant": "GPT-5.6 Luna (max)",
@@ -3378,8 +3378,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gpt-5-6-luna",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_intelligence_index",
@@ -3397,11 +3397,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/gpt-5-6-luna",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:a79a0071efc76a9b",
+    "configuration_id": "aa_intelligence_index:d7353d014533ee32",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-sol",
     "variant": "GPT-5.6 Sol (max) [proxy]",
@@ -3410,19 +3410,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 40.0891,
+    "score": 39.6738,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Sol (max) [proxy]",
-      "score": 40.0891,
+      "score": 39.6738,
       "secondary": {
         "scoreRoundedDisplay": 40,
         "intelligenceIndexIsEstimated": true,
@@ -3435,14 +3435,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-6-sol",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.05,
-          "median_error": 0.89,
-          "validated_on": 109,
+          "band": 2.28,
+          "median_error": 1.02,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-6-sol"
           ],
@@ -3459,16 +3459,16 @@
             "omniscience",
             "hle-diamond"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:c4bc87c5642d77a5",
+    "configuration_id": "aa_intelligence_index:a7c8133100364945",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-sol",
     "variant": "GPT-5.6 Sol (high) [proxy]",
@@ -3477,21 +3477,21 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 32.1526,
+    "score": 30.9385,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Sol (high) [proxy]",
-      "score": 32.1526,
+      "score": 30.9385,
       "secondary": {
-        "scoreRoundedDisplay": 32,
+        "scoreRoundedDisplay": 31,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-6-sol-high",
         "shortName": "GPT-5.6 Sol (high) [proxy]",
@@ -3502,14 +3502,14 @@
         "effort": "high",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-6-sol-high",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-6-sol-high"
           ],
@@ -3526,16 +3526,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:d4e975a39d6c515a",
+    "configuration_id": "aa_intelligence_index:b0e23bdc272b5e19",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-sol",
     "variant": "GPT-5.6 Sol (low) [proxy]",
@@ -3544,21 +3544,21 @@
     "agent_harness": null,
     "reasoning_effort": "low",
     "service_mode": null,
-    "score": 19.7242,
+    "score": 20.659,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Sol (low) [proxy]",
-      "score": 19.7242,
+      "score": 20.659,
       "secondary": {
-        "scoreRoundedDisplay": 20,
+        "scoreRoundedDisplay": 21,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-6-sol-low",
         "shortName": "GPT-5.6 Sol (low) [proxy]",
@@ -3569,14 +3569,14 @@
         "effort": "low",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-6-sol-low",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-6-sol-low"
           ],
@@ -3593,16 +3593,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:bfdf1fb9109d6e41",
+    "configuration_id": "aa_intelligence_index:0cd1eb035d8938ac",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-sol",
     "variant": "GPT-5.6 Sol (medium) [proxy]",
@@ -3611,21 +3611,21 @@
     "agent_harness": null,
     "reasoning_effort": "medium",
     "service_mode": null,
-    "score": 27.9436,
+    "score": 27.1834,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Sol (medium) [proxy]",
-      "score": 27.9436,
+      "score": 27.1834,
       "secondary": {
-        "scoreRoundedDisplay": 28,
+        "scoreRoundedDisplay": 27,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-6-sol-medium",
         "shortName": "GPT-5.6 Sol (medium) [proxy]",
@@ -3636,14 +3636,14 @@
         "effort": "medium",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-6-sol-medium",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-6-sol-medium"
           ],
@@ -3660,16 +3660,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:b573351b4b82256c",
+    "configuration_id": "aa_intelligence_index:343645ce27f0a3f9",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-sol",
     "variant": "GPT-5.6 Sol (xhigh) [proxy]",
@@ -3678,21 +3678,21 @@
     "agent_harness": null,
     "reasoning_effort": "xhigh",
     "service_mode": null,
-    "score": 34.5449,
+    "score": 32.4214,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Sol (xhigh) [proxy]",
-      "score": 34.5449,
+      "score": 32.4214,
       "secondary": {
-        "scoreRoundedDisplay": 35,
+        "scoreRoundedDisplay": 32,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:gpt-5-6-sol-xhigh",
         "shortName": "GPT-5.6 Sol (xhigh) [proxy]",
@@ -3703,14 +3703,14 @@
         "effort": "xhigh",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/gpt-5-6-sol-xhigh",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "gpt-5-6-sol-xhigh"
           ],
@@ -3727,16 +3727,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:9d1031b971d64b8e",
+    "configuration_id": "aa_intelligence_index:e91067c7c3db3501",
     "board": "aa_intelligence_index",
     "model": "gpt-5.6-terra",
     "variant": "GPT-5.6 Terra (max)",
@@ -3745,19 +3745,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 32.3433563656461,
+    "score": 32.242346264636,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gpt-5-6-terra",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_intelligence_index",
       "variantLabel": "GPT-5.6 Terra (max)",
-      "score": 32.3433563656461,
+      "score": 32.242346264636,
       "secondary": {
         "scoreRoundedDisplay": 32,
         "intelligenceIndexIsEstimated": null,
@@ -3770,11 +3770,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/gpt-5-6-terra",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:a30924edc3739769",
+    "configuration_id": "aa_intelligence_index:42ba204eac081134",
     "board": "aa_intelligence_index",
     "model": "gpt-6-luna",
     "variant": "GPT-6 Luna (max)",
@@ -3789,8 +3789,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/gpt-6-luna",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-6-luna",
       "boardId": "aa_intelligence_index",
@@ -3808,11 +3808,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/gpt-6-luna",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:62dd1e3bb857342e",
+    "configuration_id": "aa_intelligence_index:ca9e432ac14ffd75",
     "board": "aa_intelligence_index",
     "model": "grok-4.5",
     "variant": "Grok 4.5 (high) [proxy]",
@@ -3821,19 +3821,19 @@
     "agent_harness": null,
     "reasoning_effort": "high",
     "service_mode": null,
-    "score": 25.9391,
+    "score": 26.2921,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "grok-4.5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Grok 4.5 (high) [proxy]",
-      "score": 25.9391,
+      "score": 26.2921,
       "secondary": {
         "scoreRoundedDisplay": 26,
         "intelligenceIndexIsEstimated": true,
@@ -3846,14 +3846,14 @@
         "effort": "high",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/grok-4-5",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "grok-4-5"
           ],
@@ -3870,16 +3870,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:d2aea418104f2837",
+    "configuration_id": "aa_intelligence_index:9f55c04fcf84af69",
     "board": "aa_intelligence_index",
     "model": "grok-4.6",
     "variant": "Grok 4.6 (xhigh)",
@@ -3894,8 +3894,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/grok-4-6-xhigh",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "grok-4.6",
       "boardId": "aa_intelligence_index",
@@ -3913,11 +3913,11 @@
         "effort": "xhigh"
       },
       "source": "https://artificialanalysis.ai/models/grok-4-6-xhigh",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:b5475c51d5defa9c",
+    "configuration_id": "aa_intelligence_index:465cb35410ff570a",
     "board": "aa_intelligence_index",
     "model": "grok-4.7",
     "variant": "Grok 4.7 (xhigh)",
@@ -3926,19 +3926,19 @@
     "agent_harness": null,
     "reasoning_effort": "xhigh",
     "service_mode": null,
-    "score": 35.4850117067196,
+    "score": 35.3663261006589,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/grok-4-7",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "grok-4.7",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Grok 4.7 (xhigh)",
-      "score": 35.4850117067196,
+      "score": 35.3663261006589,
       "secondary": {
         "scoreRoundedDisplay": 35,
         "intelligenceIndexIsEstimated": null,
@@ -3951,11 +3951,11 @@
         "effort": "xhigh"
       },
       "source": "https://artificialanalysis.ai/models/grok-4-7",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:cd26c412791b3e1b",
+    "configuration_id": "aa_intelligence_index:a45a14396ca703ce",
     "board": "aa_intelligence_index",
     "model": "hy3",
     "variant": "Hy3 [proxy]",
@@ -3964,19 +3964,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 14.0018,
+    "score": 14.3997,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "hy3",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Hy3 [proxy]",
-      "score": 14.0018,
+      "score": 14.3997,
       "secondary": {
         "scoreRoundedDisplay": 14,
         "intelligenceIndexIsEstimated": true,
@@ -3989,14 +3989,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/hy3",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.89,
-          "median_error": 1.12,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "hy3"
           ],
@@ -4013,16 +4013,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:ba1332ef8330a119",
+    "configuration_id": "aa_intelligence_index:44564f2367ae136b",
     "board": "aa_intelligence_index",
     "model": "inkling",
     "variant": "Inkling (xhigh)",
@@ -4031,21 +4031,21 @@
     "agent_harness": null,
     "reasoning_effort": "xhigh",
     "service_mode": null,
-    "score": 12.4781698715401,
+    "score": 12.5286749220451,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/inkling",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "inkling",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Inkling (xhigh)",
-      "score": 12.4781698715401,
+      "score": 12.5286749220451,
       "secondary": {
-        "scoreRoundedDisplay": 12,
+        "scoreRoundedDisplay": 13,
         "intelligenceIndexIsEstimated": null,
         "slug": "inkling",
         "shortName": "Inkling (xhigh)",
@@ -4056,11 +4056,11 @@
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/inkling",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:570b2aad60e55447",
+    "configuration_id": "aa_intelligence_index:d05fa1acf26cdd01",
     "board": "aa_intelligence_index",
     "model": "inkling-small",
     "variant": "Inkling Small",
@@ -4075,8 +4075,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/inkling-small",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "inkling-small",
       "boardId": "aa_intelligence_index",
@@ -4089,16 +4089,16 @@
         "shortName": "Inkling Small",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Thinking Machines",
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/inkling-small",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:57463fc69a1af559",
+    "configuration_id": "aa_intelligence_index:b5ade2bf421546ba",
     "board": "aa_intelligence_index",
     "model": "kimi-k2.6",
     "variant": "Kimi K2.6 [proxy]",
@@ -4107,19 +4107,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 15.203,
+    "score": 14.7176,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k2.6",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Kimi K2.6 [proxy]",
-      "score": 15.203,
+      "score": 14.7176,
       "secondary": {
         "scoreRoundedDisplay": 15,
         "intelligenceIndexIsEstimated": true,
@@ -4132,14 +4132,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/kimi-k2-6",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.79,
-          "median_error": 2.18,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "kimi-k2-6"
           ],
@@ -4156,16 +4156,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:75977011cbca4c79",
+    "configuration_id": "aa_intelligence_index:0edcab24c75baab6",
     "board": "aa_intelligence_index",
     "model": "kimi-k2.7-code",
     "variant": "Kimi K2.7 Code [proxy]",
@@ -4174,21 +4174,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 15.6377,
+    "score": 15.0321,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k2.7-code",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Kimi K2.7 Code [proxy]",
-      "score": 15.6377,
+      "score": 15.0321,
       "secondary": {
-        "scoreRoundedDisplay": 16,
+        "scoreRoundedDisplay": 15,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:kimi-k2-7-code",
         "shortName": "Kimi K2.7 Code [proxy]",
@@ -4199,14 +4199,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/kimi-k2-7-code",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 3.14,
-          "median_error": 0.97,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "kimi-k2-7-code"
           ],
@@ -4223,16 +4223,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:e809f78cb4393376",
+    "configuration_id": "aa_intelligence_index:296f9900253b9606",
     "board": "aa_intelligence_index",
     "model": "kimi-k3",
     "variant": "Kimi K3 (low)",
@@ -4247,8 +4247,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/kimi-k3-low",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k3",
       "boardId": "aa_intelligence_index",
@@ -4266,11 +4266,11 @@
         "effort": "low"
       },
       "source": "https://artificialanalysis.ai/models/kimi-k3-low",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:1ad8e623ac4f4959",
+    "configuration_id": "aa_intelligence_index:285c9124159cdbef",
     "board": "aa_intelligence_index",
     "model": "longcat-2.0",
     "variant": "LongCat 2.0 [proxy]",
@@ -4279,19 +4279,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 12.2033,
+    "score": 11.5599,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "longcat-2.0",
       "boardId": "aa_intelligence_index",
       "variantLabel": "LongCat 2.0 [proxy]",
-      "score": 12.2033,
+      "score": 11.5599,
       "secondary": {
         "scoreRoundedDisplay": 12,
         "intelligenceIndexIsEstimated": true,
@@ -4304,14 +4304,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/longcat-2-0",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.89,
-          "median_error": 1.12,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "longcat-2-0"
           ],
@@ -4328,16 +4328,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:e098be374c3b9e41",
+    "configuration_id": "aa_intelligence_index:bfc3f304bf435532",
     "board": "aa_intelligence_index",
     "model": "mimo-v2.5",
     "variant": "MiMo-V2.5 [proxy]",
@@ -4346,21 +4346,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 11.9622,
+    "score": 10.815,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "mimo-v2.5",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiMo-V2.5 [proxy]",
-      "score": 11.9622,
+      "score": 10.815,
       "secondary": {
-        "scoreRoundedDisplay": 12,
+        "scoreRoundedDisplay": 11,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:mimo-v2-5-0424",
         "shortName": "MiMo-V2.5 [proxy]",
@@ -4371,14 +4371,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/mimo-v2-5-0424",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.58,
-          "median_error": 2.03,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "mimo-v2-5-0424"
           ],
@@ -4395,16 +4395,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:59c360a82a46543f",
+    "configuration_id": "aa_intelligence_index:78486cb9479cee69",
     "board": "aa_intelligence_index",
     "model": "mimo-v2.5-pro",
     "variant": "MiMo-V2.5-Pro [proxy]",
@@ -4413,19 +4413,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 12.9324,
+    "score": 13.3122,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "mimo-v2.5-pro",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiMo-V2.5-Pro [proxy]",
-      "score": 12.9324,
+      "score": 13.3122,
       "secondary": {
         "scoreRoundedDisplay": 13,
         "intelligenceIndexIsEstimated": true,
@@ -4438,14 +4438,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/mimo-v2-5-pro",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "mimo-v2-5-pro"
           ],
@@ -4462,16 +4462,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:dc4032b1fe5823be",
+    "configuration_id": "aa_intelligence_index:62b0f5a07ad72d39",
     "board": "aa_intelligence_index",
     "model": "mimo-v2.6-flash",
     "variant": "MiMo-V2.6-Flash",
@@ -4480,19 +4480,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 26.7276981444568,
+    "score": 26.8287082454669,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "mimo-v2.6-flash",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiMo-V2.6-Flash",
-      "score": 26.7276981444568,
+      "score": 26.8287082454669,
       "secondary": {
         "scoreRoundedDisplay": 27,
         "intelligenceIndexIsEstimated": null,
@@ -4505,11 +4505,11 @@
         "effort": "default"
       },
       "source": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:da183b1f4a091ce5",
+    "configuration_id": "aa_intelligence_index:d1fb1a7f8c07d807",
     "board": "aa_intelligence_index",
     "model": "mimo-v2.6-pro",
     "variant": "MiMo-V2.6-Pro",
@@ -4518,19 +4518,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 29.8897833093321,
+    "score": 29.9402883598371,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "mimo-v2.6-pro",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiMo-V2.6-Pro",
-      "score": 29.8897833093321,
+      "score": 29.9402883598371,
       "secondary": {
         "scoreRoundedDisplay": 30,
         "intelligenceIndexIsEstimated": null,
@@ -4543,11 +4543,11 @@
         "effort": "default"
       },
       "source": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:8c4ef6db141c0312",
+    "configuration_id": "aa_intelligence_index:fa9011fe5e0adca8",
     "board": "aa_intelligence_index",
     "model": "minimax-m2.7",
     "variant": "MiniMax-M2.7 [proxy]",
@@ -4556,21 +4556,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 10.7005,
+    "score": 10.1341,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "minimax-m2.7",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiniMax-M2.7 [proxy]",
-      "score": 10.7005,
+      "score": 10.1341,
       "secondary": {
-        "scoreRoundedDisplay": 11,
+        "scoreRoundedDisplay": 10,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:minimax-m2-7",
         "shortName": "MiniMax-M2.7 [proxy]",
@@ -4581,14 +4581,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/minimax-m2-7",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "minimax-m2-7"
           ],
@@ -4605,16 +4605,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:ff378f1749b2a88d",
+    "configuration_id": "aa_intelligence_index:40fdcd8dc611364d",
     "board": "aa_intelligence_index",
     "model": "minimax-m3",
     "variant": "MiniMax-M3",
@@ -4623,19 +4623,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 18.8789083859255,
+    "score": 19.0483629313801,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/minimax-m3",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "minimax-m3",
       "boardId": "aa_intelligence_index",
       "variantLabel": "MiniMax-M3",
-      "score": 18.8789083859255,
+      "score": 19.0483629313801,
       "secondary": {
         "scoreRoundedDisplay": 19,
         "intelligenceIndexIsEstimated": null,
@@ -4643,16 +4643,16 @@
         "shortName": "MiniMax-M3",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "MiniMax",
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/minimax-m3",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:a5376d7ed19cb281",
+    "configuration_id": "aa_intelligence_index:2e9de6c6a5151611",
     "board": "aa_intelligence_index",
     "model": "muse-spark-1.2",
     "variant": "Muse Spark 1.2 (xhigh) [proxy]",
@@ -4661,21 +4661,21 @@
     "agent_harness": null,
     "reasoning_effort": "xhigh",
     "service_mode": null,
-    "score": 21.9645,
+    "score": 25.7236,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.2",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Muse Spark 1.2 (xhigh) [proxy]",
-      "score": 21.9645,
+      "score": 25.7236,
       "secondary": {
-        "scoreRoundedDisplay": 22,
+        "scoreRoundedDisplay": 26,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:muse-spark-1-2",
         "shortName": "Muse Spark 1.2 (xhigh) [proxy]",
@@ -4686,14 +4686,14 @@
         "effort": "xhigh",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/muse-spark-1-2",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "muse-spark-1-2"
           ],
@@ -4710,16 +4710,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:c55afb6aaa80cd6c",
+    "configuration_id": "aa_intelligence_index:75865e577dc489ee",
     "board": "aa_intelligence_index",
     "model": "muse-spark-1.3",
     "variant": "Muse Spark 1.3 (max)",
@@ -4734,8 +4734,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/muse-spark-1-3",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.3",
       "boardId": "aa_intelligence_index",
@@ -4753,11 +4753,11 @@
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/muse-spark-1-3",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:ecfc4b7758ed0643",
+    "configuration_id": "aa_intelligence_index:496c23c0388f1636",
     "board": "aa_intelligence_index",
     "model": "nemotron-3-ultra",
     "variant": "Nemotron 3 Ultra",
@@ -4772,8 +4772,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "nemotron-3-ultra",
       "boardId": "aa_intelligence_index",
@@ -4791,11 +4791,11 @@
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:4daf7eb826dd29d4",
+    "configuration_id": "aa_intelligence_index:d2fc3ee1bc4bf6cd",
     "board": "aa_intelligence_index",
     "model": "qwen3.7-max",
     "variant": "Qwen3.7 Max [proxy]",
@@ -4804,21 +4804,21 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 17.7413,
+    "score": 16.5527,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.7-max",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Qwen3.7 Max [proxy]",
-      "score": 17.7413,
+      "score": 16.5527,
       "secondary": {
-        "scoreRoundedDisplay": 18,
+        "scoreRoundedDisplay": 17,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:qwen3-7-max",
         "shortName": "Qwen3.7 Max [proxy]",
@@ -4829,14 +4829,14 @@
         "effort": "max",
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/qwen3-7-max",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 5.7,
-          "median_error": 2.36,
-          "validated_on": 109,
+          "band": 4.12,
+          "median_error": 1.82,
+          "validated_on": 26,
           "anchor_slugs": [
             "qwen3-7-max"
           ],
@@ -4853,16 +4853,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:7a4aea1a8ced3810",
+    "configuration_id": "aa_intelligence_index:d3dee1dfe79e44f7",
     "board": "aa_intelligence_index",
     "model": "qwen3.7-plus",
     "variant": "Qwen3.7 Plus [proxy]",
@@ -4871,21 +4871,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 16.0093,
+    "score": 14.9591,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.7-plus",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Qwen3.7 Plus [proxy]",
-      "score": 16.0093,
+      "score": 14.9591,
       "secondary": {
-        "scoreRoundedDisplay": 16,
+        "scoreRoundedDisplay": 15,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:qwen3-7-plus",
         "shortName": "Qwen3.7 Plus [proxy]",
@@ -4896,14 +4896,14 @@
         "effort": null,
         "proxy": true,
         "estimate": {
-          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 109 AA-scored configurations (R2 0.9990) applied",
+          "method": "v5 component reconstruction: missing v5 evaluations imputed from this configuration's AA benchmarks, then the v5 combination fitted on 26 AA-scored configurations (R2 0.9998) applied",
           "basis": [
             "https://artificialanalysis.ai/models/qwen3-7-plus",
             "scripts/aa_v5_reconstruct.py"
           ],
-          "band": 2.97,
-          "median_error": 0.97,
-          "validated_on": 109,
+          "band": 2.67,
+          "median_error": 1.35,
+          "validated_on": 26,
           "anchor_slugs": [
             "qwen3-7-plus"
           ],
@@ -4920,16 +4920,16 @@
             "critpt-v2-hard",
             "terminal-bench-science"
           ],
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:324770206ecec017",
+    "configuration_id": "aa_intelligence_index:4140d8c62ec840f3",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-27b",
     "variant": "Qwen3.8 27B (xhigh)",
@@ -4944,8 +4944,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-27b",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-27b",
       "boardId": "aa_intelligence_index",
@@ -4958,16 +4958,16 @@
         "shortName": "Qwen3.8 27B (xhigh)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": "xhigh"
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-27b",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:89b93087bee60d95",
+    "configuration_id": "aa_intelligence_index:07dae8bf73e38d92",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-27b",
     "variant": "Qwen3.8 27B (low)",
@@ -4982,8 +4982,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-27b-low",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-27b",
       "boardId": "aa_intelligence_index",
@@ -4996,16 +4996,16 @@
         "shortName": "Qwen3.8 27B (low)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": "low"
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-27b-low",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:247ec704b6478ed7",
+    "configuration_id": "aa_intelligence_index:8c77cf26501d6d06",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-27b",
     "variant": "Qwen3.8 27B (medium)",
@@ -5014,36 +5014,36 @@
     "agent_harness": null,
     "reasoning_effort": "medium",
     "service_mode": null,
-    "score": 17.4831648632067,
+    "score": 17.5023479440148,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-27b-medium",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-27b",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Qwen3.8 27B (medium)",
-      "score": 17.4831648632067,
+      "score": 17.5023479440148,
       "secondary": {
-        "scoreRoundedDisplay": 17,
+        "scoreRoundedDisplay": 18,
         "intelligenceIndexIsEstimated": null,
         "slug": "qwen3-8-27b-medium",
         "shortName": "Qwen3.8 27B (medium)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": "medium"
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-27b-medium",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:d4019c9bbff562c1",
+    "configuration_id": "aa_intelligence_index:ad54f5d907b7b29c",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-27b",
     "variant": "Qwen3.8 27B (non-reasoning)",
@@ -5058,8 +5058,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-27b-non-reasoning",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-27b",
       "boardId": "aa_intelligence_index",
@@ -5072,16 +5072,16 @@
         "shortName": "Qwen3.8 27B (non-reasoning)",
         "releaseDate": null,
         "isReasoning": false,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": null
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-27b-non-reasoning",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:1e83d073b88333fc",
+    "configuration_id": "aa_intelligence_index:ed2d50b808415896",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-max",
     "variant": "Qwen3.8 Max (0902)",
@@ -5090,19 +5090,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 33.6545627367888,
+    "score": 33.6861915246676,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-max",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-max",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Qwen3.8 Max (0902)",
-      "score": 33.6545627367888,
+      "score": 33.6861915246676,
       "secondary": {
         "scoreRoundedDisplay": 34,
         "intelligenceIndexIsEstimated": null,
@@ -5110,16 +5110,16 @@
         "shortName": "Qwen3.8 Max (0902)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": "max"
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-max",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:c1261c8d98a1d413",
+    "configuration_id": "aa_intelligence_index:6e2494abf8fb6eb0",
     "board": "aa_intelligence_index",
     "model": "qwen3.8-max-0902",
     "variant": "Qwen3.8 Max (0902)",
@@ -5128,19 +5128,19 @@
     "agent_harness": null,
     "reasoning_effort": "max",
     "service_mode": null,
-    "score": 33.6545627367888,
+    "score": 33.6861915246676,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/models/qwen3-8-max",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-max-0902",
       "boardId": "aa_intelligence_index",
       "variantLabel": "Qwen3.8 Max (0902)",
-      "score": 33.6545627367888,
+      "score": 33.6861915246676,
       "secondary": {
         "scoreRoundedDisplay": 34,
         "intelligenceIndexIsEstimated": null,
@@ -5148,54 +5148,16 @@
         "shortName": "Qwen3.8 Max (0902)",
         "releaseDate": null,
         "isReasoning": true,
-        "deprecated": false,
+        "deprecated": true,
         "modelCreatorName": "Alibaba",
         "effort": "0902 snapshot"
       },
       "source": "https://artificialanalysis.ai/models/qwen3-8-max",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-14"
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:f6a91ed6199d00e7",
-    "board": "aa_intelligence_index",
-    "model": "step-5-preview",
-    "variant": "Step 5 Preview",
-    "score_is_estimated": null,
-    "score_is_proxy": false,
-    "agent_harness": null,
-    "reasoning_effort": null,
-    "service_mode": null,
-    "score": 28.5283090216016,
-    "score_low": null,
-    "score_high": null,
-    "mean_cost_usd_per_task": null,
-    "median_cost_usd_per_task": null,
-    "source": "https://artificialanalysis.ai/models/step-5",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
-    "raw_record": {
-      "model": "step-5-preview",
-      "boardId": "aa_intelligence_index",
-      "variantLabel": "Step 5 Preview",
-      "score": 28.5283090216016,
-      "secondary": {
-        "scoreRoundedDisplay": 29,
-        "intelligenceIndexIsEstimated": null,
-        "slug": "step-5",
-        "shortName": "Step 5 Preview",
-        "releaseDate": null,
-        "isReasoning": true,
-        "deprecated": false,
-        "modelCreatorName": "StepFun",
-        "effort": "preview"
-      },
-      "source": "https://artificialanalysis.ai/models/step-5",
-      "checkedAt": "2026-11-09"
-    }
-  },
-  {
-    "configuration_id": "aa_intelligence_index:f596f33013195807",
+    "configuration_id": "aa_intelligence_index:719cb17aef2366fa",
     "board": "aa_intelligence_index",
     "model": "glm-5.3-flashx",
     "variant": "glm-5.3-flashx [proxy]",
@@ -5204,19 +5166,19 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 27.8039,
+    "score": 27.743,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.3-flashx",
       "boardId": "aa_intelligence_index",
       "variantLabel": "glm-5.3-flashx [proxy]",
-      "score": 27.8039,
+      "score": 27.743,
       "secondary": {
         "scoreRoundedDisplay": 28,
         "intelligenceIndexIsEstimated": true,
@@ -5239,16 +5201,16 @@
             "glm-5-3-flash"
           ],
           "note": "Z.ai/OpenRouter describe FlashX as the high-speed variant of GLM-5.3-Flash; same weights, faster serving.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:37b9d42537c8127a",
+    "configuration_id": "aa_intelligence_index:d3e28985628ff196",
     "board": "aa_intelligence_index",
     "model": "muse-spark-1.3-contributor",
     "variant": "muse-spark-1.3-contributor [proxy]",
@@ -5263,8 +5225,8 @@
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.3-contributor",
       "boardId": "aa_intelligence_index",
@@ -5291,16 +5253,16 @@
             "muse-spark-1-3"
           ],
           "note": "Contributor tier of the same Muse Spark 1.3 model; the provider prices it as the same capability at a lower rate.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:dca44bab201f81d8",
+    "configuration_id": "aa_intelligence_index:62084a1e25cb6912",
     "board": "aa_intelligence_index",
     "model": "muse-spark-1.2-contributor",
     "variant": "muse-spark-1.2-contributor [proxy]",
@@ -5309,21 +5271,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 21.9645,
+    "score": 25.7236,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.2-contributor",
       "boardId": "aa_intelligence_index",
       "variantLabel": "muse-spark-1.2-contributor [proxy]",
-      "score": 21.9645,
+      "score": 25.7236,
       "secondary": {
-        "scoreRoundedDisplay": 22,
+        "scoreRoundedDisplay": 26,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:muse-spark-1.2-contributor",
         "shortName": "muse-spark-1.2-contributor [proxy]",
@@ -5338,21 +5300,21 @@
           "basis": [
             "https://commandcode.ai/docs/plans/goat"
           ],
-          "band": 7.2,
+          "band": 5.62,
           "anchor_slugs": [
             "muse-spark-1-2"
           ],
           "note": "Contributor tier of the same Muse Spark 1.2 model.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:855af776606b58c2",
+    "configuration_id": "aa_intelligence_index:23bf401d2cda9b18",
     "board": "aa_intelligence_index",
     "model": "deepseek-v4-flash-fast",
     "variant": "deepseek-v4-flash-fast [proxy]",
@@ -5361,21 +5323,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 22.3758,
+    "score": 23.3457,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash-fast",
       "boardId": "aa_intelligence_index",
       "variantLabel": "deepseek-v4-flash-fast [proxy]",
-      "score": 22.3758,
+      "score": 23.3457,
       "secondary": {
-        "scoreRoundedDisplay": 22,
+        "scoreRoundedDisplay": 23,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:deepseek-v4-flash-fast",
         "shortName": "deepseek-v4-flash-fast [proxy]",
@@ -5390,21 +5352,21 @@
           "basis": [
             "https://commandcode.ai/docs/plans/goat"
           ],
-          "band": 6.97,
+          "band": 5.62,
           "anchor_slugs": [
             "deepseek-v4-flash"
           ],
           "note": "Fast serving variant of DeepSeek V4 Flash; the provider lists it as the same model with different allowance.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:8dbfdd7db54b0602",
+    "configuration_id": "aa_intelligence_index:3ad5f27f0751dbc2",
     "board": "aa_intelligence_index",
     "model": "kimi-k2.7-code-highspeed",
     "variant": "kimi-k2.7-code-highspeed [proxy]",
@@ -5413,21 +5375,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 15.6377,
+    "score": 15.0321,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k2.7-code-highspeed",
       "boardId": "aa_intelligence_index",
       "variantLabel": "kimi-k2.7-code-highspeed [proxy]",
-      "score": 15.6377,
+      "score": 15.0321,
       "secondary": {
-        "scoreRoundedDisplay": 16,
+        "scoreRoundedDisplay": 15,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:kimi-k2.7-code-highspeed",
         "shortName": "kimi-k2.7-code-highspeed [proxy]",
@@ -5442,21 +5404,21 @@
           "basis": [
             "https://commandcode.ai/docs/plans/goat"
           ],
-          "band": 4.64,
+          "band": 4.17,
           "anchor_slugs": [
             "kimi-k2-7-code"
           ],
           "note": "HighSpeed serving variant of Kimi K2.7 Code; the provider lists it as the same model with an independent allowance.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_intelligence_index:5480cf7161dce39b",
+    "configuration_id": "aa_intelligence_index:1e7facbc17345460",
     "board": "aa_intelligence_index",
     "model": "glm-5.2-fast",
     "variant": "glm-5.2-fast [proxy]",
@@ -5465,21 +5427,21 @@
     "agent_harness": null,
     "reasoning_effort": null,
     "service_mode": null,
-    "score": 18.8346,
+    "score": 19.719,
     "score_low": null,
     "score_high": null,
     "mean_cost_usd_per_task": null,
     "median_cost_usd_per_task": null,
     "source": "proxy: see estimate.basis",
-    "checked_at": "2026-11-09",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "checked_at": "2026-12-14",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.2-fast",
       "boardId": "aa_intelligence_index",
       "variantLabel": "glm-5.2-fast [proxy]",
-      "score": 18.8346,
+      "score": 19.719,
       "secondary": {
-        "scoreRoundedDisplay": 19,
+        "scoreRoundedDisplay": 20,
         "intelligenceIndexIsEstimated": true,
         "slug": "proxy:glm-5.2-fast",
         "shortName": "glm-5.2-fast [proxy]",
@@ -5494,21 +5456,21 @@
           "basis": [
             "https://commandcode.ai/docs/plans/goat"
           ],
-          "band": 4.38,
+          "band": 3.82,
           "anchor_slugs": [
             "glm-5-2"
           ],
           "note": "Fast serving variant of GLM-5.2; the provider lists it as the same model with an independent allowance.",
-          "estimated_at": "2026-11-09"
+          "estimated_at": "2026-12-14"
         }
       },
       "source": "proxy: see estimate.basis",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-14",
       "estimated": true
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:e5ae346d9dce7919",
+    "configuration_id": "aa_coding_agent_index:adcdbfc8407bf48d",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (xhigh)",
@@ -5524,7 +5486,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -5586,7 +5548,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:5d48beefded63778",
+    "configuration_id": "aa_coding_agent_index:f43ecec76faf7b6c",
     "board": "aa_coding_agent_index",
     "model": "muse-spark-1.3",
     "variant": "Muse Code - Muse Spark 1.3 (max)",
@@ -5602,7 +5564,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.3",
       "boardId": "aa_coding_agent_index",
@@ -5664,7 +5626,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:38b1fead3d8e02ca",
+    "configuration_id": "aa_coding_agent_index:030853e2bab0baa1",
     "board": "aa_coding_agent_index",
     "model": "claude-fable-5",
     "variant": "Claude Code - Fable 5 (max) (with fallback)",
@@ -5680,7 +5642,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_coding_agent_index",
@@ -5742,7 +5704,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:27f4903f8eabe7eb",
+    "configuration_id": "aa_coding_agent_index:abc098e1f58458ff",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (max)",
@@ -5758,7 +5720,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -5820,7 +5782,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:161a8fa0f2eda0b6",
+    "configuration_id": "aa_coding_agent_index:68a4f617d0febfcc",
     "board": "aa_coding_agent_index",
     "model": "claude-fable-5",
     "variant": "Claude Code - Fable 5 (xhigh) (with fallback)",
@@ -5836,7 +5798,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_coding_agent_index",
@@ -5898,7 +5860,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:e3cf523843a99e90",
+    "configuration_id": "aa_coding_agent_index:257c62dc9f43dde5",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (high)",
@@ -5914,7 +5876,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -5976,7 +5938,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:277b057bf6cce0cc",
+    "configuration_id": "aa_coding_agent_index:186138b90fd3b949",
     "board": "aa_coding_agent_index",
     "model": "claude-fable-5",
     "variant": "Claude Code - Fable 5 (high) (with fallback)",
@@ -5992,7 +5954,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_coding_agent_index",
@@ -6054,7 +6016,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:cbd269a7041424f2",
+    "configuration_id": "aa_coding_agent_index:a31ef631077b2caa",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (max)",
@@ -6070,7 +6032,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -6132,7 +6094,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:02e751699b509ead",
+    "configuration_id": "aa_coding_agent_index:9d57053a19d5ccd4",
     "board": "aa_coding_agent_index",
     "model": "muse-spark-1.3",
     "variant": "Muse Code - Muse Spark 1.3 (xhigh)",
@@ -6148,7 +6110,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.3",
       "boardId": "aa_coding_agent_index",
@@ -6210,7 +6172,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:a174ada19669c3ac",
+    "configuration_id": "aa_coding_agent_index:c470e24533f77c3e",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (high)",
@@ -6226,7 +6188,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -6288,7 +6250,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:774eed6fa3557140",
+    "configuration_id": "aa_coding_agent_index:a036dea1027b0732",
     "board": "aa_coding_agent_index",
     "model": "grok-4.5",
     "variant": "Grok Build - Grok 4.5 (high)",
@@ -6304,7 +6266,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "grok-4.5",
       "boardId": "aa_coding_agent_index",
@@ -6366,7 +6328,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:4c60b39170137b9e",
+    "configuration_id": "aa_coding_agent_index:c46af60fb7c93b37",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (medium)",
@@ -6382,7 +6344,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -6444,7 +6406,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:fb962cf2f3183a89",
+    "configuration_id": "aa_coding_agent_index:bfc2ba9ab3684c4d",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (xhigh)",
@@ -6460,7 +6422,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -6522,7 +6484,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:f176bc540bd7762b",
+    "configuration_id": "aa_coding_agent_index:781270d911956505",
     "board": "aa_coding_agent_index",
     "model": "claude-fable-5",
     "variant": "Claude Code - Fable 5 (medium) (with fallback)",
@@ -6538,7 +6500,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_coding_agent_index",
@@ -6600,7 +6562,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:398985db238944a0",
+    "configuration_id": "aa_coding_agent_index:5bf64131b32e5363",
     "board": "aa_coding_agent_index",
     "model": "kimi-k3",
     "variant": "Kimi Code CLI - Kimi K3",
@@ -6616,7 +6578,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k3",
       "boardId": "aa_coding_agent_index",
@@ -6678,7 +6640,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:30fc49cc84759395",
+    "configuration_id": "aa_coding_agent_index:624fbe9ecc7f60a9",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Code - Opus 4.8 (max)",
@@ -6694,7 +6656,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_coding_agent_index",
@@ -6756,7 +6718,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:dc40848315a1b935",
+    "configuration_id": "aa_coding_agent_index:d2bb4adf3987ce1e",
     "board": "aa_coding_agent_index",
     "model": "muse-spark-1.2",
     "variant": "Muse Code - Muse Spark 1.2 (xhigh)",
@@ -6772,7 +6734,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.2",
       "boardId": "aa_coding_agent_index",
@@ -6834,7 +6796,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:336c499ef66d1322",
+    "configuration_id": "aa_coding_agent_index:ac3babb7a9fd061e",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (medium)",
@@ -6850,7 +6812,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -6912,7 +6874,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:f8196cb3fe23846d",
+    "configuration_id": "aa_coding_agent_index:0f7104e77fb32e2d",
     "board": "aa_coding_agent_index",
     "model": "qwen3.8-max",
     "variant": "Claude Code - Qwen3.8 Max",
@@ -6928,7 +6890,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.8-max",
       "boardId": "aa_coding_agent_index",
@@ -6990,7 +6952,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:7e65037511d4f440",
+    "configuration_id": "aa_coding_agent_index:70994529cdf6a3a8",
     "board": "aa_coding_agent_index",
     "model": "gemini-3.8-flash",
     "variant": "Opencode - Gemini 3.8 Flash (high)",
@@ -7006,7 +6968,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.8-flash",
       "boardId": "aa_coding_agent_index",
@@ -7068,7 +7030,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:8616816c59983844",
+    "configuration_id": "aa_coding_agent_index:da4db8c2d5a472e6",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.5",
     "variant": "Codex - GPT-5.5 (xhigh)",
@@ -7084,7 +7046,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_coding_agent_index",
@@ -7146,7 +7108,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:b72a34b5827df041",
+    "configuration_id": "aa_coding_agent_index:5cc7e52563d28acb",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (max)",
@@ -7162,7 +7124,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -7224,7 +7186,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:7180e8b4627ab7ab",
+    "configuration_id": "aa_coding_agent_index:7773b4fb5e62f115",
     "board": "aa_coding_agent_index",
     "model": "gemini-3.7-flash",
     "variant": "Opencode - Gemini 3.7 Flash (high)",
@@ -7240,7 +7202,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.7-flash",
       "boardId": "aa_coding_agent_index",
@@ -7302,7 +7264,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:03c5f20ae13b7cab",
+    "configuration_id": "aa_coding_agent_index:13efe0a2babe7535",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (low)",
@@ -7318,7 +7280,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -7380,7 +7342,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:ca6ae9457316be48",
+    "configuration_id": "aa_coding_agent_index:41ef6e48f5074f09",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-5",
     "variant": "Claude Code - Opus 5 (none)",
@@ -7396,7 +7358,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-5",
       "boardId": "aa_coding_agent_index",
@@ -7458,7 +7420,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:a1060981bfb91a86",
+    "configuration_id": "aa_coding_agent_index:447f55153cb20538",
     "board": "aa_coding_agent_index",
     "model": "gemini-3.8-flash",
     "variant": "Antigravity SDK - Gemini 3.8 Flash (high)",
@@ -7474,7 +7436,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.8-flash",
       "boardId": "aa_coding_agent_index",
@@ -7536,7 +7498,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:2704375578b02561",
+    "configuration_id": "aa_coding_agent_index:6c09ec7a3bbe34ed",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Code - Opus 4.8 (xhigh)",
@@ -7552,7 +7514,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_coding_agent_index",
@@ -7614,7 +7576,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:e6a46d60e7134852",
+    "configuration_id": "aa_coding_agent_index:7dbf566c3faa89f8",
     "board": "aa_coding_agent_index",
     "model": "muse-spark-1.2",
     "variant": "Opencode - Muse Spark 1.2 (xhigh)",
@@ -7630,7 +7592,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "muse-spark-1.2",
       "boardId": "aa_coding_agent_index",
@@ -7692,7 +7654,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:6583c2be91db99bb",
+    "configuration_id": "aa_coding_agent_index:0a9985b75becfa67",
     "board": "aa_coding_agent_index",
     "model": "claude-fable-5",
     "variant": "Claude Code - Fable 5 (low) (with fallback)",
@@ -7708,7 +7670,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-fable-5",
       "boardId": "aa_coding_agent_index",
@@ -7770,7 +7732,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:98c04f9933ace33f",
+    "configuration_id": "aa_coding_agent_index:57dd396a4caa409e",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Code - Opus 4.8 (high)",
@@ -7786,7 +7748,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_coding_agent_index",
@@ -7848,7 +7810,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:2fd41b64b51e6883",
+    "configuration_id": "aa_coding_agent_index:99eac205667cb189",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (max)",
@@ -7864,7 +7826,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
@@ -7926,7 +7888,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:62d1a40b873430ca",
+    "configuration_id": "aa_coding_agent_index:38a2fa299ca41003",
     "board": "aa_coding_agent_index",
     "model": "gemini-3.7-flash",
     "variant": "Antigravity SDK - Gemini 3.7 Flash (high)",
@@ -7942,7 +7904,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.7-flash",
       "boardId": "aa_coding_agent_index",
@@ -8004,7 +7966,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:0499edd9dbd92ffb",
+    "configuration_id": "aa_coding_agent_index:fbae60b61f3f73f0",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (xhigh)",
@@ -8020,7 +7982,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -8082,7 +8044,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:32443b38978a8ff9",
+    "configuration_id": "aa_coding_agent_index:4ef0bfa027e9adf0",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Code - Opus 4.8 (medium)",
@@ -8098,7 +8060,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_coding_agent_index",
@@ -8160,7 +8122,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:dc697e2bf2df4b01",
+    "configuration_id": "aa_coding_agent_index:9a204fdaf9037efd",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.5",
     "variant": "Codex - GPT-5.5 (medium)",
@@ -8176,7 +8138,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_coding_agent_index",
@@ -8238,7 +8200,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:9973d32eb35db6a5",
+    "configuration_id": "aa_coding_agent_index:9c074d282b6143c2",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (low)",
@@ -8254,7 +8216,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -8316,7 +8278,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:0f8d96ce70b83e8f",
+    "configuration_id": "aa_coding_agent_index:b1034c8436d30e8b",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (high)",
@@ -8332,7 +8294,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -8394,7 +8356,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:ef30fdabcd186dc9",
+    "configuration_id": "aa_coding_agent_index:e4462342ec91523e",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (xhigh)",
@@ -8410,7 +8372,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
@@ -8472,7 +8434,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:f5217c7c2f6e1bdc",
+    "configuration_id": "aa_coding_agent_index:5cbf0106eb9ac386",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (high)",
@@ -8488,7 +8450,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
@@ -8550,7 +8512,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:c3bbb00f651dbc4c",
+    "configuration_id": "aa_coding_agent_index:f690424426a36049",
     "board": "aa_coding_agent_index",
     "model": "deepseek-v4-flash",
     "variant": "Codex - DeepSeek V4 Flash 0731 (max)",
@@ -8566,7 +8528,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-flash",
       "boardId": "aa_coding_agent_index",
@@ -8628,7 +8590,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:1f6ca4a2f0ced153",
+    "configuration_id": "aa_coding_agent_index:98bcf844bb662062",
     "board": "aa_coding_agent_index",
     "model": "claude-opus-4.8",
     "variant": "Claude Code - Opus 4.8 (low)",
@@ -8644,7 +8606,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "claude-opus-4.8",
       "boardId": "aa_coding_agent_index",
@@ -8706,7 +8668,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:62d3f91e82dee2c6",
+    "configuration_id": "aa_coding_agent_index:6ab33928de344741",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (medium)",
@@ -8722,7 +8684,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -8784,7 +8746,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:af1adeb0428e61e6",
+    "configuration_id": "aa_coding_agent_index:573e5c5ef413a9d0",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.5",
     "variant": "Cursor CLI - GPT-5.5 (medium)",
@@ -8800,7 +8762,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.5",
       "boardId": "aa_coding_agent_index",
@@ -8862,7 +8824,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:d8197f69423e9098",
+    "configuration_id": "aa_coding_agent_index:021c205daa4065dc",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-sol",
     "variant": "Codex - GPT-5.6 Sol (none)",
@@ -8878,7 +8840,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-sol",
       "boardId": "aa_coding_agent_index",
@@ -8940,7 +8902,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:f20a887e15c38dae",
+    "configuration_id": "aa_coding_agent_index:473509645f6c7019",
     "board": "aa_coding_agent_index",
     "model": "glm-5.2",
     "variant": "Claude Code - GLM-5.2",
@@ -8956,7 +8918,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.2",
       "boardId": "aa_coding_agent_index",
@@ -9018,7 +8980,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:9eb2aed265a5ea48",
+    "configuration_id": "aa_coding_agent_index:cba1b7dcccb63c0e",
     "board": "aa_coding_agent_index",
     "model": "deepseek-v4-pro",
     "variant": "Codex - DeepSeek V4 Pro 0813 (max)",
@@ -9034,7 +8996,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-pro",
       "boardId": "aa_coding_agent_index",
@@ -9096,7 +9058,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:0e0ece748c322831",
+    "configuration_id": "aa_coding_agent_index:cdcf015c24878406",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (medium)",
@@ -9112,7 +9074,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
@@ -9174,7 +9136,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:42f02a648794f3ac",
+    "configuration_id": "aa_coding_agent_index:ee69cab6f6dfb6c4",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (low)",
@@ -9190,7 +9152,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -9252,7 +9214,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:efeecf9f97d97519",
+    "configuration_id": "aa_coding_agent_index:3928e2b7eaa98a77",
     "board": "aa_coding_agent_index",
     "model": "composer-2.5",
     "variant": "Cursor CLI - Composer 2.5 Fast",
@@ -9268,7 +9230,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "composer-2.5",
       "boardId": "aa_coding_agent_index",
@@ -9330,7 +9292,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:e5a8e92db615c7af",
+    "configuration_id": "aa_coding_agent_index:708a2eee9bc752d1",
     "board": "aa_coding_agent_index",
     "model": "composer-2.5",
     "variant": "Cursor CLI - Composer 2.5",
@@ -9346,7 +9308,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "composer-2.5",
       "boardId": "aa_coding_agent_index",
@@ -9408,7 +9370,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:d0877fcc298489c0",
+    "configuration_id": "aa_coding_agent_index:ebac5e00a0951854",
     "board": "aa_coding_agent_index",
     "model": "qwen3.7-plus",
     "variant": "Claude Code - Qwen3.7 Plus (thinking)",
@@ -9424,7 +9386,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "qwen3.7-plus",
       "boardId": "aa_coding_agent_index",
@@ -9486,7 +9448,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:052e2cb38d4f18f3",
+    "configuration_id": "aa_coding_agent_index:56c9794d4109c39c",
     "board": "aa_coding_agent_index",
     "model": "glm-5.1",
     "variant": "Claude Code - GLM-5.1",
@@ -9502,7 +9464,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "glm-5.1",
       "boardId": "aa_coding_agent_index",
@@ -9564,7 +9526,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:6ada85211c378d92",
+    "configuration_id": "aa_coding_agent_index:9e8616f5b83e9ec4",
     "board": "aa_coding_agent_index",
     "model": "kimi-k2.6",
     "variant": "Claude Code - Kimi K2.6",
@@ -9580,7 +9542,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "kimi-k2.6",
       "boardId": "aa_coding_agent_index",
@@ -9642,7 +9604,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:892ca9eef55bacc7",
+    "configuration_id": "aa_coding_agent_index:46adf31d07ecb78f",
     "board": "aa_coding_agent_index",
     "model": "gemini-3.1-pro",
     "variant": "Gemini CLI - Gemini 3.1 Pro (high)",
@@ -9658,7 +9620,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gemini-3.1-pro",
       "boardId": "aa_coding_agent_index",
@@ -9720,7 +9682,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:3d79df1363e384c1",
+    "configuration_id": "aa_coding_agent_index:d46a45cafec406c8",
     "board": "aa_coding_agent_index",
     "model": "deepseek-v4-pro",
     "variant": "Claude Code - DeepSeek V4 Pro (high)",
@@ -9736,7 +9698,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "deepseek-v4-pro",
       "boardId": "aa_coding_agent_index",
@@ -9798,7 +9760,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:348b847ede64c23a",
+    "configuration_id": "aa_coding_agent_index:b7408f92edb9fb30",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (low)",
@@ -9814,7 +9776,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
@@ -9876,7 +9838,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:5d790a2404b92a92",
+    "configuration_id": "aa_coding_agent_index:5deab5167a2e3abc",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-terra",
     "variant": "Codex - GPT-5.6 Terra (none)",
@@ -9892,7 +9854,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-terra",
       "boardId": "aa_coding_agent_index",
@@ -9954,7 +9916,7 @@
     }
   },
   {
-    "configuration_id": "aa_coding_agent_index:2add8dc1432c62cf",
+    "configuration_id": "aa_coding_agent_index:8d7aecd83127aec3",
     "board": "aa_coding_agent_index",
     "model": "gpt-5.6-luna",
     "variant": "Codex - GPT-5.6 Luna (none)",
@@ -9970,7 +9932,7 @@
     "median_cost_usd_per_task": null,
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "checked_at": "2026-09-25",
-    "archive": "scores-aa-v5-2026-11-09.json",
+    "archive": "scores-aa-v5-2026-12-14.json",
     "raw_record": {
       "model": "gpt-5.6-luna",
       "boardId": "aa_coding_agent_index",
