@@ -44,6 +44,7 @@ DECODER = json.JSONDecoder()
 # on configurations present in both sources on 2026-11-09.
 PAGE_FIELDS = {
     "automationBenchPartialScore": "automationbench-aa", "terminalBench40": "terminalbench-4-0",
+    "terminalBench41": "terminalbench-4-1",
     "frontierCode20": "frontiercode-2-0", "omniscience": "omniscience", "gdpPdfAllPass": "gdp-pdf",
     "hleDiamond": "hle-diamond", "critptAgenticHard": "critpt-v2-hard", "terminalBenchScience": "terminal-bench-science",
     "analystAgent": "aa-analyst-agent", "apexAgents": "apex-agents-aa",
@@ -97,11 +98,42 @@ def version_of(html: str) -> str | None:
     return max(found, key=lambda v: tuple(int(p) for p in v.split("."))) if found else None
 
 
+_EFFORT_SUFFIXES = {
+    "high": "-high", "low": "-low", "medium": "-medium", "xhigh": "-xhigh",
+    "non-reasoning": "-non-reasoning", "reasoning": "-reasoning",
+}
+
+
+def leaderboard_slug(m: dict) -> str | None:
+    """Configuration slug for a leaderboard row, or None when it cannot be told apart.
+
+    The leaderboard no longer carries a configuration ``slug`` (checked 2026-12-21: every
+    row's top-level ``slug`` is absent). Each row names its release (``release.slug``) and
+    an effort ``suffix``. A model page's slug is the release slug for the default (max)
+    effort and ``<release>-<effort>`` otherwise, with ``Max``/``None`` meaning the default.
+    Suffixes that are not a plain effort (``Medium, Default Fallback``, ``64K Context``)
+    cannot be mapped confidently, so those rows yield None rather than a guessed slug.
+    """
+    release = (m.get("release") or {}).get("slug")
+    if not release:
+        return None
+    suffix = (m.get("suffix") or "").strip()
+    if suffix in ("", "Max"):
+        return release
+    key = suffix.lower()
+    if key in _EFFORT_SUFFIXES:
+        return release + _EFFORT_SUFFIXES[key]
+    return None
+
+
 def leaderboard_record(m: dict) -> dict:
     benchmarks = {k: v for k, v in (m.get("scores") or {}).items() if number(v) is not None}
+    # The headline ``omniscience`` score is a top-level field, not a scores entry, on both
+    # the leaderboard and model pages. Without it the v5 component reads as missing.
     if number(m.get("omniscience")) is not None:
         benchmarks["omniscience"] = m["omniscience"]
     record = {k: m.get(k) for k in IDENTITY}
+    record["slug"] = leaderboard_slug(m)
     record.update({"modelCreatorName": m.get("modelCreatorName"), "benchmarks": benchmarks, "readFrom": "leaderboard"})
     return record
 
@@ -237,7 +269,11 @@ def main() -> int:
     if key < 0:
         raise SystemExit("leaderboard has no initialModels payload")
     models, _ = DECODER.raw_decode(body[body.index("[", key):])
-    records = {m["slug"]: leaderboard_record(m) for m in models if m.get("slug")}
+    records = {}
+    for m in models:
+        record = leaderboard_record(m)
+        if record.get("slug"):
+            records[record["slug"]] = record
     wanted = sorted(mapped_slugs() | {e["anchor"] for e in SAME_WEIGHTS} | set(args.slugs))
     missing, failed, page_observations = [], [], []
     for n, slug in enumerate(wanted, 1):
