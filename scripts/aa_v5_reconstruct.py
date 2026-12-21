@@ -29,8 +29,12 @@ from __future__ import annotations
 
 import numpy as np
 
-COMPONENTS = ("aa-briefcase", "automationbench-aa", "terminalbench-4-0", "frontiercode-2-0", "omniscience",
+COMPONENTS = ("aa-briefcase", "automationbench-aa", "terminalbench-4-1", "frontiercode-2-0", "omniscience",
               "gdp-pdf", "hle-diamond", "critpt-v2-hard", "terminal-bench-science")
+# AA renamed the terminal-bench v5 component from 4.0 to 4.1 (both fields present on pages
+# and leaderboard rows in Dec 2026, with 4.1 the live score). Snapshots built with 4.0 keep
+# that key in rawRecords; read it as the same component so an older snapshot still trains.
+COMPONENT_ALIASES = {"terminalbench-4-0": "terminalbench-4-1"}
 MIN_PRESENT = 4   # measured v5 evaluations required; 3 or fewer give a p90 band above 7 points
 MIN_TRAIN = 25    # scored configurations needed to fit one imputation
 RIDGE = 1e-3      # per-row ridge strength; keeps collinear benchmark fits stable
@@ -40,12 +44,21 @@ def number(value):
     return value if isinstance(value, (int, float)) and not isinstance(value, bool) else None
 
 
+def canonical(benchmarks: dict) -> dict:
+    """Benchmark map with renamed components folded onto their current slug (4.0 -> 4.1 wins)."""
+    out = dict(benchmarks or {})
+    for old, new in COMPONENT_ALIASES.items():
+        if old in out and new not in out:
+            out[new] = out[old]
+    return out
+
+
 class Reconstructor:
     def __init__(self, records: list[dict]):
         """records: compact AA records; those with a measured v5 score and all nine evaluations train the fit."""
-        self.train = [(r["benchmarks"], r["intelligenceIndex"]) for r in records
+        self.train = [(canonical(r.get("benchmarks")), r["intelligenceIndex"]) for r in records
                       if number(r.get("intelligenceIndex")) is not None and not r.get("intelligenceIndexIsEstimated")
-                      and all(c in r.get("benchmarks", {}) for c in COMPONENTS)]
+                      and all(c in canonical(r.get("benchmarks")) for c in COMPONENTS)]
         if len(self.train) < MIN_TRAIN:
             raise ValueError(f"only {len(self.train)} fully scored configurations; need {MIN_TRAIN}")
         self._X = np.array([[v[c] for c in COMPONENTS] + [1.0] for v, _ in self.train])
@@ -84,6 +97,7 @@ class Reconstructor:
     def estimate(self, vec: dict, train: list | None = None, weights=None) -> float | None:
         train = self.train if train is None else train
         weights = self.weights if weights is None else weights
+        vec = canonical(vec)
         if sum(1 for c in COMPONENTS if c in vec) < MIN_PRESENT:
             return None
         full = dict(vec)

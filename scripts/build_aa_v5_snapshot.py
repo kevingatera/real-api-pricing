@@ -90,10 +90,19 @@ def reassigned_slugs(prior: dict, records: dict) -> dict[str, tuple[str, str]]:
 
 
 def check_payload(prior: dict, records: dict, mapping: list, version: str) -> None:
-    """Refuse a payload that lost a mapped configuration or one of its evaluations since the prior v5 build.
+    """Refuse a payload that lost a mapped configuration since the prior v5 build.
 
-    A timeout or page-layout change in the fetch looks the same as AA dropping data. Either way a
-    person should look before scores disappear from the board.
+    A timeout or page-layout change in the fetch looks the same as AA dropping a
+    configuration. Either way a person should look before it disappears from the board.
+
+    Lost evaluations and a lost v5 score do NOT refuse the build. AA legitimately
+    de-scores configurations (removing its Intelligence Index while keeping the
+    component evaluations) and stops publishing individual evaluations for
+    configurations it has not scored. Refusing on those made the weekly job fail
+    outright in Dec 2026, when AA de-scored 21 mapped configurations at once and
+    predictions for them had to fall back to reconstruction from the evaluations
+    still published. A lost score is reported on the summary instead (see
+    ``lostScores`` in build()), so a human still sees it in the PR.
     """
     prior_version = next(b["name"] for b in prior["boards"] if b["boardId"] == BOARD).rsplit("v", 1)[-1]
     if prior_version.split(".")[0] != version.split(".")[0]:
@@ -103,12 +112,6 @@ def check_payload(prior: dict, records: dict, mapping: list, version: str) -> No
     for slug in sorted({e["slug"] for e in mapping} & set(before)):
         if slug not in records:
             problems.append(f"{slug}: no record in this payload")
-            continue
-        lost = sorted(set(before[slug].get("benchmarks", {})) - set(records[slug].get("benchmarks", {})))
-        if lost:
-            problems.append(f"{slug}: lost {', '.join(lost)}")
-        if number(before[slug].get("intelligenceIndex")) is not None and number(records[slug].get("intelligenceIndex")) is None:
-            problems.append(f"{slug}: lost its v5 score")
     if problems:
         raise SystemExit("payload is missing data the prior v5 snapshot had; check the fetch before rebuilding:\n  "
                          + "\n  ".join(problems))
@@ -288,7 +291,7 @@ def build(payload: dict, date: str) -> tuple[str, dict, dict]:
                 "metric": "Intelligence Index",
                 "snapshotDate": date,
                 "note": ("Intelligence Index v5 combines nine evaluations: AA-Briefcase, AutomationBench-AA, "
-                         "Terminal-Bench 4.0, FrontierCode 2.0, Omniscience, GDP.pdf, HLE Diamond, CritPt v2 Hard "
+                         "Terminal-Bench 4.1, FrontierCode 2.0, Omniscience, GDP.pdf, HLE Diamond, CritPt v2 Hard "
                          "and Terminal-Bench Science. Scores are not comparable with v4.3.2; a lower number is not "
                          "a regression. This board replaces the v4.3.2 board as a whole."),
             },
@@ -362,6 +365,10 @@ def summarize(prior_name: str, prior: dict, out: dict, records: dict, mapping: l
                                 if not r["secondary"].get("proxy") and k in before and before[k]["secondary"].get("proxy")),
         "added": sorted(f"{k[0]} ({k[1]})" for k in set(after) - set(before)),
         "removed": sorted(f"{k[0]} ({k[1]})" for k in set(before) - set(after)),
+        "lostScores": sorted(r["slug"] for r in prior["rawRecords"][BOARD]
+                             if number(r.get("intelligenceIndex")) is not None
+                             and r["slug"] in records
+                             and number(records[r["slug"]].get("intelligenceIndex")) is None),
         "notEstimated": [e["model"] for e in out["notEstimated"]],
         "unmappedNew": [{"slug": s, "name": n, "intelligenceIndex": v} for s, n, v in unmapped_new],
     }
